@@ -1,8 +1,98 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-mail",
-  "updatedAt": "2026-12-22T15:24:13.257Z",
+  "updatedAt": "2026-12-22T23:27:10.303Z",
   "versions": [
+    {
+      "version": "0.3.3",
+      "publishedAt": "2026-12-22T23:20:07.299Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-mail/-/pkg-mail-0.3.3.tgz",
+      "integrity": "sha512-yiOz7ZEdmkXhHLm0nqDBnTyw7fs8NUoEO+tMbtxGw6rXrH04w6nv1off4FfLMI9ncSqehQoR38L6Jm6aveKAzw==",
+      "size": 875732,
+      "manifest": {
+        "id": "com.ikenga.mail",
+        "name": "Mail",
+        "version": "0.3.3",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "mail.index",
+              "title": "Mail",
+              "icon": "mail",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh"
+          ],
+          "sqlite.tables": [
+            "email_messages",
+            "email_replies",
+            "email_drafts",
+            "contacts",
+            "mail_thread_state",
+            "email_actions",
+            "email_index"
+          ],
+          "vault.keys": [],
+          "engine": [
+            "invoke"
+          ]
+        },
+        "requires": [
+          {
+            "kind": "skill",
+            "name": "skill-mail"
+          }
+        ]
+      },
+      "deps": []
+    },
     {
       "version": "0.3.2",
       "publishedAt": "2026-11-01T01:54:47.896Z",

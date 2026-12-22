@@ -1,8 +1,88 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-tasks",
-  "updatedAt": "2026-12-22T15:24:13.257Z",
+  "updatedAt": "2026-12-22T23:27:10.303Z",
   "versions": [
+    {
+      "version": "0.9.2",
+      "publishedAt": "2026-12-22T23:20:07.484Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-tasks/-/pkg-tasks-0.9.2.tgz",
+      "integrity": "sha512-KhrGldZ8hGk51Vau6N1ONh2vfHUocq7GxVUumIJPiVuQ4KMRy4i90JMtLB3lM7lfC8idJrKhsmiv6YbE7sGdPw==",
+      "size": 970932,
+      "manifest": {
+        "id": "com.ikenga.tasks",
+        "name": "Tasks",
+        "version": "0.9.2",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "tasks.index",
+              "title": "Tasks",
+              "icon": "check-square",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh"
+          ],
+          "sqlite.tables": [
+            "tasks",
+            "task_events",
+            "task_signals"
+          ],
+          "vault.keys": [],
+          "engine": [
+            "invoke"
+          ]
+        }
+      },
+      "deps": []
+    },
     {
       "version": "0.9.1",
       "publishedAt": "2026-11-01T01:54:47.803Z",

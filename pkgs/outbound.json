@@ -1,8 +1,150 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-outbound",
-  "updatedAt": "2026-09-23T04:57:30.601Z",
+  "updatedAt": "2026-12-22T23:27:10.303Z",
   "versions": [
+    {
+      "version": "0.4.1",
+      "publishedAt": "2026-12-22T23:23:38.468Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-outbound/-/pkg-outbound-0.4.1.tgz",
+      "integrity": "sha512-9E75dydGL5xtiE4T/sOYvmM4ePoh4A1raZ1qDO8SxQ423+IyNtLyBKhSihUU6OpAEPeQLGJKGPb28pu1jZOY7w==",
+      "size": 1256000,
+      "manifest": {
+        "id": "com.ikenga.outbound",
+        "name": "Outbound",
+        "version": "0.4.1",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "outbound.index",
+              "title": "Outbox",
+              "icon": "send",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/email",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/newsletter",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/social",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/sequences",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/approvals",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/schedule",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            },
+            {
+              "path": "/sent",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ],
+            "img-src": [
+              "'self'",
+              "data:",
+              "blob:",
+              "https:"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          },
+          "paActions": true,
+          "http": {
+            "auth_secret": "twenty"
+          },
+          "secrets": {
+            "declarations": [
+              {
+                "name": "twenty",
+                "vault_key": "TWENTY_API_KEY"
+              }
+            ]
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh",
+            "https://twenty.royalti.io/rest/"
+          ],
+          "sqlite.tables": [
+            "pa_action_drafts",
+            "receivables",
+            "newsletter_sends"
+          ],
+          "vault.keys": [
+            "TWENTY_API_KEY"
+          ],
+          "engine": [
+            "invoke"
+          ]
+        },
+        "requires": [
+          {
+            "kind": "skill",
+            "name": "skill-outbound"
+          }
+        ]
+      },
+      "deps": []
+    },
     {
       "version": "0.3.2",
       "publishedAt": "2026-09-23T04:59:06.210Z",

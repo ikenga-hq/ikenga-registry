@@ -1,8 +1,97 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-content",
-  "updatedAt": "2026-12-22T15:24:13.257Z",
+  "updatedAt": "2026-12-22T23:27:10.303Z",
   "versions": [
+    {
+      "version": "0.4.3",
+      "publishedAt": "2026-12-22T23:20:07.273Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-content/-/pkg-content-0.4.3.tgz",
+      "integrity": "sha512-tdJMn9z1ffUGOdrT9Z/wRY45NsDX1egTZYJXnLc1+jXdwJqzhdl7kz2RXLs1reApyoBG8Dews3Jqiif2CDa34g==",
+      "size": 871146,
+      "manifest": {
+        "id": "com.ikenga.content",
+        "name": "Content",
+        "version": "0.4.3",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "content.index",
+              "title": "Content",
+              "icon": "file-text",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh"
+          ],
+          "sqlite.tables": [
+            "content_pieces",
+            "content_published",
+            "content_stage_transitions",
+            "content_calendar",
+            "social_queue",
+            "calendar_events"
+          ],
+          "vault.keys": [],
+          "engine": [
+            "invoke"
+          ]
+        },
+        "requires": [
+          {
+            "kind": "skill",
+            "name": "skill-content"
+          }
+        ]
+      },
+      "deps": []
+    },
     {
       "version": "0.4.2",
       "publishedAt": "2026-11-01T01:54:47.598Z",
