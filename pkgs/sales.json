@@ -1,8 +1,90 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-sales",
-  "updatedAt": "2026-10-03T04:46:45.606Z",
+  "updatedAt": "2026-12-22T15:24:13.257Z",
   "versions": [
+    {
+      "version": "0.5.1",
+      "publishedAt": "2026-11-01T01:54:46.966Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-sales/-/pkg-sales-0.5.1.tgz",
+      "integrity": "sha512-ojaFbdCcziMP+6h3ZIasYLkEnqqJjhIF1d+0X1OzJX643SWjMsWA0N0BTY02ng3QnQHlADJbWzZHJOM/LUH1vQ==",
+      "size": 371973,
+      "manifest": {
+        "id": "com.ikenga.sales",
+        "name": "Sales",
+        "version": "0.5.1",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "sales.index",
+              "title": "Sales",
+              "icon": "trending-up",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh"
+          ],
+          "sqlite.tables": [
+            "sales_deals",
+            "sales_activities",
+            "sales_forecasts",
+            "sales_lead_scores",
+            "contacts"
+          ],
+          "vault.keys": [],
+          "engine": [
+            "invoke"
+          ]
+        }
+      },
+      "deps": []
+    },
     {
       "version": "0.5.0",
       "publishedAt": "2026-10-03T04:47:23.985Z",

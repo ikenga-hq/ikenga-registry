@@ -1,6 +1,6 @@
 {
   "$schemaVersion": 1,
-  "updatedAt": "2026-10-26T09:40:35.920Z",
+  "updatedAt": "2026-12-22T15:24:13.257Z",
   "pkgs": [
     {
       "name": "@ikenga/mcp-browser",
@@ -20,7 +20,7 @@
     },
     {
       "name": "@ikenga/mcp-iyke",
-      "latest": "0.3.0",
+      "latest": "0.3.1",
       "detail": "pkgs/mcp-iyke.json",
       "description": "Model Context Protocol (MCP) server that exposes the Ikenga desktop app's iyke control bridge — drive a running Tauri AI workspace from any MCP client (Claude, Cursor, etc.).",
       "kind": "skill",
@@ -28,7 +28,7 @@
     },
     {
       "name": "@ikenga/pkg-agent-ops",
-      "latest": "0.2.3",
+      "latest": "0.2.4",
       "detail": "pkgs/agent-ops.json",
       "description": "Agent Ops — schedule observability, run history, and failure triage over ikenga.db. Multi-file iframe pkg, no build step.",
       "kind": "embedded",
@@ -45,7 +45,7 @@
     },
     {
       "name": "@ikenga/pkg-content",
-      "latest": "0.4.1",
+      "latest": "0.4.2",
       "detail": "pkgs/content.json",
       "description": "Content — Pipeline (kanban + list), Calendar, Published over the production content schema. Multi-file iframe pkg; deterministic CSS vendoring build.",
       "kind": "embedded",
@@ -62,7 +62,7 @@
     },
     {
       "name": "@ikenga/pkg-engine-claude-code",
-      "latest": "0.2.1",
+      "latest": "0.2.2",
       "detail": "pkgs/engine-claude-code.json",
       "description": "Claude Code engine adapter for Ikenga — wraps the `claude` CLI as the default AI engine.",
       "kind": "engine",
@@ -120,7 +120,7 @@
     },
     {
       "name": "@ikenga/pkg-finance",
-      "latest": "0.3.2",
+      "latest": "0.3.3",
       "detail": "pkgs/finance.json",
       "description": "Finance — Overview / Transactions / Receivables / Inter-Company / Reports over the production finance schema. Multi-file iframe pkg; deterministic CSS vendoring build.",
       "kind": "embedded",
@@ -146,7 +146,7 @@
     },
     {
       "name": "@ikenga/pkg-mail",
-      "latest": "0.3.1",
+      "latest": "0.3.2",
       "detail": "pkgs/mail.json",
       "description": "Mail — Inbox, Triage, All, Drafts over the production mail schema. No-build iframe pkg; deterministic CSS vendoring build.",
       "kind": "embedded",
@@ -188,7 +188,7 @@
     },
     {
       "name": "@ikenga/pkg-research",
-      "latest": "0.3.1",
+      "latest": "0.3.2",
       "detail": "pkgs/research.json",
       "description": "Research — Reports (list+detail), Sources (monitored register), Personas (ICP grid) over the research_notes + research_sources schema. Multi-file iframe pkg; deterministic CSS vendoring build.",
       "kind": "embedded",
@@ -197,7 +197,7 @@
     },
     {
       "name": "@ikenga/pkg-sales",
-      "latest": "0.5.0",
+      "latest": "0.5.1",
       "detail": "pkgs/sales.json",
       "description": "Sales: a pipeline, forecast and won-deals view for your deals, stored on this computer.",
       "kind": "embedded",
@@ -221,7 +221,7 @@
     },
     {
       "name": "@ikenga/pkg-strategy",
-      "latest": "0.3.1",
+      "latest": "0.3.2",
       "detail": "pkgs/strategy.json",
       "description": "Strategy — OKR board (board + list), Cycles, Reviews over the production strategy schema. Multi-file iframe pkg; deterministic CSS vendoring build.",
       "kind": "embedded",
@@ -230,7 +230,7 @@
     },
     {
       "name": "@ikenga/pkg-studio",
-      "latest": "0.9.0",
+      "latest": "0.9.1",
       "detail": "pkgs/studio.json",
       "description": "com.ikenga.studio app pkg — project sidecar (storyboard/render queue with fal.ai + Excalidraw renderer adapters), FFmpeg-backed exporter, prompt-package Track-B handoff, a 40-tool MCP server, and the full M-A production-desk iframe UI.",
       "kind": "embedded",
@@ -238,7 +238,7 @@
     },
     {
       "name": "@ikenga/pkg-tasks",
-      "latest": "0.9.0",
+      "latest": "0.9.1",
       "detail": "pkgs/tasks.json",
       "description": "Tasks: list, agenda and triage for your work, stored on this computer.",
       "kind": "embedded",
@@ -254,7 +254,7 @@
     },
     {
       "name": "@ikenga/skill-groundwork",
-      "latest": "0.8.3",
+      "latest": "0.8.4",
       "detail": "pkgs/skill-groundwork.json",
       "description": "Reusable research → design → plan → orchestrate → act skill for Claude Code.",
       "kind": "skill",
@@ -270,7 +270,7 @@
     },
     {
       "name": "@ikenga/storyboard-workflow",
-      "latest": "0.2.1",
+      "latest": "0.2.2",
       "detail": "pkgs/storyboard-workflow.json",
       "description": "Engine-agnostic 3-pass storyboard workflow. The only Studio-coupled fragment is an optional --mode personal block that stays inert elsewhere.",
       "kind": "skill",
@@ -321,7 +321,7 @@
     },
     {
       "name": "@ikenga/studio-toolchain",
-      "latest": "0.2.1",
+      "latest": "0.2.2",
       "detail": "pkgs/studio-toolchain.json",
       "description": "Studio toolchain suite — the interview/instantiate/render/author loop (init, oneshot, watch, archetype-build, block-author, generate-narration, freeform-video) that drives the Studio MCP surface (archetype.* / block.* / render.*).",
       "kind": "bundle",
@@ -338,7 +338,7 @@
     },
     {
       "name": "@ikenga/video-script-structure",
-      "latest": "0.2.1",
+      "latest": "0.2.2",
       "detail": "pkgs/video-script-structure.json",
       "description": "Pure schema/convention doc for video script structure. Engine-agnostic, zero deps — a reusable authoring convention any agent can adopt.",
       "kind": "skill",

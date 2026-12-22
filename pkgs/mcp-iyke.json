@@ -1,8 +1,43 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/mcp-iyke",
-  "updatedAt": "2026-09-23T04:57:30.601Z",
+  "updatedAt": "2026-12-22T15:24:13.257Z",
   "versions": [
+    {
+      "version": "0.3.1",
+      "publishedAt": "2026-10-06T18:30:57.412Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/mcp-iyke/-/mcp-iyke-0.3.1.tgz",
+      "integrity": "sha512-h2VXc04YP6bTdtvb7UhIopF0/eUbvj/WuAZnBYXqxFJgZOAPnMKfe4S8a9wLzgcv/kJ1wr8mvovSrsLa87O4uQ==",
+      "size": 923377,
+      "manifest": {
+        "id": "com.ikenga.mcp-iyke",
+        "name": "Iyke MCP",
+        "version": "0.3.1",
+        "ikenga_api": "1",
+        "kind": "skill",
+        "author": {
+          "name": "Royalti, Inc.",
+          "key": "royalti"
+        },
+        "mcp": [
+          {
+            "name": "iyke",
+            "command": "bun",
+            "args": [
+              "run",
+              "src/index.ts"
+            ],
+            "lifecycle": "long-lived"
+          }
+        ],
+        "permissions": {
+          "net": [
+            "http://127.0.0.1:*"
+          ]
+        }
+      },
+      "deps": []
+    },
     {
       "version": "0.3.0",
       "publishedAt": "2026-09-23T04:57:53.222Z",

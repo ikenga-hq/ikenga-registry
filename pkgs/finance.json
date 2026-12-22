@@ -1,8 +1,97 @@
 {
   "$schemaVersion": 1,
   "name": "@ikenga/pkg-finance",
-  "updatedAt": "2026-09-23T04:57:30.601Z",
+  "updatedAt": "2026-12-22T15:24:13.257Z",
   "versions": [
+    {
+      "version": "0.3.3",
+      "publishedAt": "2026-11-01T01:54:48.796Z",
+      "tarball": "https://registry.npmjs.org/@ikenga/pkg-finance/-/pkg-finance-0.3.3.tgz",
+      "integrity": "sha512-aLJAOwifvJsc0C0D6OFeItYNdazX1sWlPl8JOyA39vTk0spasAeRnDFA8t1gJh1XfhYtL6uZJddjGyqSXrQeRw==",
+      "size": 410481,
+      "manifest": {
+        "id": "com.ikenga.finance",
+        "name": "Finance",
+        "version": "0.3.3",
+        "ikenga_api": "1",
+        "kind": "embedded",
+        "author": {
+          "name": "Royalti",
+          "key": "royalti"
+        },
+        "ui": {
+          "views": [
+            {
+              "id": "finance.index",
+              "title": "Finance",
+              "icon": "bar-chart-2",
+              "route": "/",
+              "pin_on_install": true
+            }
+          ],
+          "routes": [
+            {
+              "path": "/",
+              "kind": "iframe",
+              "source": "dist/index.html"
+            }
+          ],
+          "csp": {
+            "script-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "style-src": [
+              "'self'",
+              "'unsafe-inline'",
+              "https://esm.sh"
+            ],
+            "font-src": [
+              "'self'",
+              "https://esm.sh",
+              "data:"
+            ],
+            "connect-src": [
+              "'self'",
+              "https://esm.sh"
+            ]
+          }
+        },
+        "capabilities": {
+          "sqlite": {
+            "db": "ikenga.local"
+          }
+        },
+        "permissions": {
+          "shell.execute": [],
+          "fs.read": [],
+          "fs.write": [],
+          "net": [
+            "https://esm.sh"
+          ],
+          "sqlite.tables": [
+            "transaction_ledger",
+            "receivables",
+            "inter_company_entries",
+            "bank_accounts",
+            "latest_account_balances",
+            "exchange_rates",
+            "cfo_processing_runs",
+            "finance_alerts",
+            "paystack_splits"
+          ],
+          "vault.keys": []
+        },
+        "requires": [
+          {
+            "kind": "skill",
+            "name": "skill-finance"
+          }
+        ]
+      },
+      "deps": []
+    },
     {
       "version": "0.3.2",
       "publishedAt": "2026-09-23T04:58:04.887Z",
