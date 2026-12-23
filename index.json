@@ -1,6 +1,6 @@
 {
   "$schemaVersion": 1,
-  "updatedAt": "2026-12-22T23:27:10.303Z",
+  "updatedAt": "2026-12-23T00:24:56.964Z",
   "pkgs": [
     {
       "name": "@ikenga/mcp-browser",
@@ -155,7 +155,7 @@
     },
     {
       "name": "@ikenga/pkg-mattermost",
-      "latest": "0.6.0",
+      "latest": "0.8.0",
       "detail": "pkgs/mattermost.json",
       "description": "Mattermost bridge sidecar for Ikenga remote agents (B5: threads mapped onto Chi runs, plan-then-approve, scheduled posts, mode ceiling and audit log)",
       "kind": "embedded",
