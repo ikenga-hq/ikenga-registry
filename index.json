@@ -1,6 +1,6 @@
 {
   "$schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:24:56.964Z",
+  "updatedAt": "2026-12-23T02:18:03.169Z",
   "pkgs": [
     {
       "name": "@ikenga/mcp-browser",
@@ -28,7 +28,7 @@
     },
     {
       "name": "@ikenga/pkg-agent-ops",
-      "latest": "0.2.5",
+      "latest": "0.2.6",
       "detail": "pkgs/agent-ops.json",
       "description": "Agent Ops — schedule observability, run history, and failure triage over ikenga.db. Multi-file iframe pkg, no build step.",
       "kind": "embedded",
@@ -37,9 +37,9 @@
     },
     {
       "name": "@ikenga/pkg-browser",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "detail": "pkgs/browser.json",
-      "description": "Playwright verb engine behind Ikenga's /iyke/browser/* contract — replaces the Rust chromiumoxide Chrome engine (ADR-018). Managed (dedicated profile) + Attach (everyday Chrome via the official Playwright extension).",
+      "description": "Playwright verb engine behind Ikenga's /iyke/browser/* contract — replaces the Rust chromiumoxide Chrome engine. Managed (dedicated profile) + Attach (everyday Chrome via the official Playwright extension).",
       "kind": "embedded",
       "ngwaKind": "sidecar"
     },
